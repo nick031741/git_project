@@ -1,0 +1,43 @@
+/* Общий стиль страницы */
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+/* Карточка */
+.card {
+    background-color: white;
+    width: 300px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовок */
+h1 {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+/* Текст */
+p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Кнопка */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
